@@ -1,0 +1,6 @@
+{
+  "name": "Inherited IRA RMD Calculator",
+  "description": "Free client-side Inherited IRA RMD Calculator for the 10-year rule, annual withdrawal amounts, Dec 31 deadlines, Eligible Designated Beneficiary rules, and IRS Single Life Table factors.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

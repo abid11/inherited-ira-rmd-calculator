@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://inherited-ira-rmd-calculator.vercel.app/sitemap.xml

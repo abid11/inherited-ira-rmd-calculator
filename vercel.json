@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/((?!assets/|src/assets/|favicon\\.ico|robots\\.txt|sitemap\\.xml|.*\\.(?:js|css|json|xml|txt|png|jpg|jpeg|gif|svg|webp|ico|woff|woff2|map)).*)",
+      "destination": "/index.html"
+    }
+  ]
+}
